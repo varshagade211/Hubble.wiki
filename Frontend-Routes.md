@@ -1,17 +1,17 @@
 ... to be finished need to go through site...
 
-SPLASH   /
+SPLASH PAGE---------/
 
-LOGIN        /login
+LOGIN PAGE--------/login
 
-SIGN UP   /sign-up
+SIGN UP PAGE-------/sign-up
 
-FEED     /posts
+USERS FEED PAGE------/posts
 
-USERS POSTS /user/posts
+USERS POSTS PAGE------/user/posts
 
-USERS LIKES /user/likes
+USERS LIKES PAGE------/user/likes
 
-USERS FOLLOWINGS /user/:id/followings
+USERS FOLLOWINGS PAGE--/user/:id/followings
 
 
