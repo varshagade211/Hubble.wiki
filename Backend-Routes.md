@@ -3,13 +3,13 @@
 > > * GET all posts--------------------/api/posts
 > > * GET all posts of current user-----/api/posts/user/posts
 > > * GET all posts by user id----------/api/posts/:userId/posts
-> > * POST, create a post--------------/api/posts/user/post
+> > * POST, create a post-------------/api/posts/user/post
 > > * PUT edit a post------------------/api/posts/user/post/:post_id
 > > * DELETE a post-------------------/api/posts/user/post/:post_id
 
 > Notes
 > > * GET all notes-------------------/api/note/all
-> > * GET all notes by post id--------/api/posts/:post_id/notes
+> > * GET all notes by post id---------/api/posts/:post_id/notes
 > > * POST, create a note by post id--/api/post/:post_id1/notes
 > > * PUT, update a note--------------/api/note/:id
 > > * DELETE a note-------------------/api/notes/:id
