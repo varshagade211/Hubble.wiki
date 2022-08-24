@@ -1,4 +1,3 @@
-## Backend Routes
 
 > Posts
 > > * GET ALL POSTS: GET  /api/posts
