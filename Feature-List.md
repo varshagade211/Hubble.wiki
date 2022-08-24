@@ -1,4 +1,3 @@
-## Feature List
 
 1. Posts
 > * GET Posts
