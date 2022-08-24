@@ -1,6 +1,6 @@
 ... to be finished need to go through site...
 
-SPLASH PAGE------------------/
+SPLASH PAGE-------------------/
 
 LOGIN PAGE--------------------/login
 
