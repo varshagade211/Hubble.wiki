@@ -12,7 +12,7 @@
 > > * GET all notes by post id----------/api/posts/:post_id/notes
 > > * POST, create a note by post id---/api/post/:post_id1/notes
 > > * PUT, update a note--------------/api/note/:id
-> > * DELETE a note------------------/api/notes/:id
+> > * DELETE a note-------------------/api/notes/:id
 
 > Follows
 > > * GET all following users------------/api/users/:id/followings
