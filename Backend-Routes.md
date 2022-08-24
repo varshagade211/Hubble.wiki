@@ -9,8 +9,8 @@
 
 > Notes
 > > * GET all notes--------------------/api/note/all
-> > * GET all notes by post id---------/api/posts/:post_id/notes
-> > * POST, create a note by post id--/api/post/:post_id1/notes
+> > * GET all notes by post id----------/api/posts/:post_id/notes
+> > * POST, create a note by post id----/api/post/:post_id1/notes
 > > * PUT, update a note--------------/api/note/:id
 > > * DELETE a note-------------------/api/notes/:id
 
