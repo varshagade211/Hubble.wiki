@@ -15,11 +15,11 @@
 > > * DELETE a note------------------/api/notes/:id
 
 > Follows
-> > * GET ALL FOLLOWING USERS: GET    /api/users/:id/followings
-> > * GET ALL FOLLOWER USERS: GET    /api/users/:id/followers
-> > * GET ALL USERS NOT BEING FOLLOWED: GET /api/users/:id/unfollowed
-> > * CREATE A NEW FOLLOWING: PUT   /api/users/:id/followings/:newUserId
-> > * DELETE A FOLLOWING: DELETE    /api/users/:id/followings/:removeUserId
+> > * GET all following users---------/api/users/:id/followings
+> > * GET all follower users----------/api/users/:id/followers
+> > * GET all users not being followed-/api/users/:id/unfollowed
+> > * PUT, create a new following------/api/users/:id/followings/:newUserId
+> > * DELETE a following---------------/api/users/:id/followings/:removeUserId
 
 > Likes
 > > * GET ALL LIKED POSTS BY USER ID: GET    /api/users/:id/likes
