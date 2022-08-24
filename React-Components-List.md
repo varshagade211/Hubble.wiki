@@ -1,33 +1,33 @@
 * NavBar
-> * NavLink to '/'
-> * LogoutButton
+> > * NavLink to '/'
+> > * LogoutButton
 * Home
-> * NavLink to Login
-> * NavLink to Sign Up
+> > * NavLink to Login
+> > * NavLink to Sign Up
 * Login Form
 * Sign Up Form
 * ProtectedRoute
 * UsersList
-> * NavLink to '/users/:id'
+> > * NavLink to '/users/:id'
 * User
 * Feed
-> * CreatePostModal 'by type'
-> * NavLink to '/user/posts'
-> * NavLink to '/user/likes'
-> * NavLink to '/user/:id/followings'
+> > * CreatePostModal 'by type'
+> > * NavLink to '/user/posts'
+> > * NavLink to '/user/likes'
+> > * NavLink to '/user/:id/followings'
 * UserPosts
-> * CreatePostModal 'by type'
-> * Post
-> * NavLink to '/user/posts'
-> * NavLink to '/user/likes'
-> * NavLink to follow user
+> > * CreatePostModal 'by type'
+> > * Post
+> > * NavLink to '/user/posts'
+> > * NavLink to '/user/likes'
+> > * NavLink to follow user
 * Notes
-> * CreateComment
-> * EditComment
+> > * CreateComment
+> > * EditComment
 * LikedPosts
 * FollowingList
-> * ManageFollowings
-> * SuggestedUsers
-> > * FollowClick
+> > * ManageFollowings
+> > * SuggestedUsers
+> > > > * FollowClick
 * FollowerList
 * FollowingUserPosts
