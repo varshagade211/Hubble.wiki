@@ -1,1 +1,5 @@
-... to be finished
+`store = {
+session:{
+        user:
+}
+}`
