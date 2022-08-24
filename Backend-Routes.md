@@ -3,9 +3,9 @@
 > > * GET all posts--------------------/api/posts
 > > * GET all posts of current user-----/api/posts/user/posts
 > > * GET all posts by user id----------/api/posts/:userId/posts
-> > * POST create a post----------------/api/posts/user/post
-> > * PUT edit a post-------------------/api/posts/user/post/:post_id
-> > * DELETE a post---------------------/api/posts/user/post/:post_id
+> > * POST create a post--------------/api/posts/user/post
+> > * PUT edit a post------------------/api/posts/user/post/:post_id
+> > * DELETE a post------------------/api/posts/user/post/:post_id
 
 > Notes
 > > * GET ALL NOTES: GET   /api/note/all
