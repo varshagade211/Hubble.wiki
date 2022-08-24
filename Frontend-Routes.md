@@ -1,10 +1,10 @@
 ... to be finished need to go through site...
 
-SPLASH PAGE---------/
+SPLASH PAGE-------------/
 
-LOGIN PAGE--------/login
+LOGIN PAGE--------------/login
 
-SIGN UP PAGE-------/sign-up
+SIGN UP PAGE------------/sign-up
 
 USERS FEED PAGE------/posts
 
