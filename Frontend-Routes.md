@@ -6,9 +6,9 @@ LOGIN PAGE--------------/login
 
 SIGN UP PAGE------------/sign-up
 
-USERS FEED PAGE------/posts
+USERS FEED PAGE--------/posts
 
-USERS POSTS PAGE------/user/posts
+USERS POSTS PAGE-----/user/posts
 
 USERS LIKES PAGE------/user/likes
 
