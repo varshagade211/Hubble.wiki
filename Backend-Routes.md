@@ -22,6 +22,6 @@
 > > * DELETE a following--------------/api/users/:id/followings/:removeUserId
 
 > Likes
-> > * GET all liked posts by user id----/api/users/:id/likes
-> > * PUT, create a new like by post id-/api/posts/:postId/like
+> > * GET all liked posts by user id------/api/users/:id/likes
+> > * PUT, create a new like by post id--/api/posts/:postId/like
 > > * DELETE a like by post id----------/api/posts/:postId/like
