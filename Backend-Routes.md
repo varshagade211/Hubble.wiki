@@ -1,6 +1,6 @@
 
 > Posts
-> > * GET ALL POSTS: GET  /api/posts
+> > * GET all posts      /api/posts
 > > * GET ALL POSTS OF CURRENT USER: GET  /api/posts/user/posts
 > > * GET ALL POSTS BY USER ID: GET /api/posts/:userId/posts
 > > * CREATE A POST: POST /api/posts/user/post
