@@ -18,7 +18,7 @@
 > > * GET all following users-----------/api/users/:id/followings
 > > * GET all follower users------------/api/users/:id/followers
 > > * GET all users not being followed-/api/users/:id/unfollowed
-> > * PUT, create a new following-----/api/users/:id/followings/:newUserId
+> > * PUT, create a new following------/api/users/:id/followings/:newUserId
 > > * DELETE a following--------------/api/users/:id/followings/:removeUserId
 
 > Likes
