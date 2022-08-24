@@ -1,8 +1,34 @@
 ```js
 store = {
-session:{ user:{}},
-posts:{...normalizedData, likedPosts:[], posts:[], userPosts:[]},
-notes:{...normalizedData, notes:[]},
-follows:{...normalizedData, followers:[], followings:[], unfollowed:[]} 
+    session:{},
+    posts:{
+        ...normalizedData, 
+        likedPosts:[
+            ...users
+        ], 
+        posts:[
+            ...normalizedPosts
+        ], 
+        userPosts:[
+            ...usersPosts
+        ]
+    },
+    notes:{
+        ...normalizedData, 
+        notes:[
+            ...notes
+        ]
+    },
+    follows:{
+        ...normalizedData, 
+        followers:[
+            ...users
+        ], 
+        followings:[
+            ...users
+        ], 
+        unfollowed:[
+            ...users
+        ]} 
 }
 ```
