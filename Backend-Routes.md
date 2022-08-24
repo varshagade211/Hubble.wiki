@@ -1,11 +1,11 @@
 
 > Posts
-> > * GET all posts--------------------/api/posts
-> > * GET all posts of current user-----/api/posts/user/posts
-> > * GET all posts by user id----------/api/posts/:userId/posts
+> > * GET all posts----------------------/api/posts
+> > * GET all posts of current user------/api/posts/user/posts
+> > * GET all posts by user id-----------/api/posts/:userId/posts
 > > * POST, create a post--------------/api/posts/user/post
 > > * PUT edit a post------------------/api/posts/user/post/:post_id
-> > * DELETE a post-------------------/api/posts/user/post/:post_id
+> > * DELETE a post------------------/api/posts/user/post/:post_id
 
 > Notes
 > > * GET all notes--------------------/api/note/all
